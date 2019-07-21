@@ -9,3 +9,13 @@
 * Une fois tout vos modification ajouter crée un commit avec la commende: `git commit -m "<the_changes>"`.
 * Puis push votre commit sur le server: `git push -u origin <new_branch_name>`.
 * Une fois push, allais fair un pull requests.
+
+* new_branch_name: 
+ * Max: 24 char
+ * Décrit la modification de la branch
+ * les espace sont remplacer par des '_' 
+ * tout en minuscule
+* the_changes: 
+ * Max: 32 char
+ * décrit le commit actuel
+ * tout en minuscule
